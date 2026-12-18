@@ -1,0 +1,96 @@
+
+/* Context listening, review and diagnostics */
+nav{gap:clamp(16px,2.1vw,34px);margin-right:8px}
+.filters{margin:16px 0 20px;flex-wrap:wrap;gap:6px}
+.filters a{display:inline-flex;background:white;font-weight:600;border:1px solid #e6e7f1;border-radius:12px;padding:10px 19px;color:#646882}
+.filters a.selected,.weekpick a.selected{background:var(--primary);color:#fff;border-color:var(--primary)}
+.coachbar,.coachlink,.clockline,.positive,.negative,.self,.weekpick,.chips,.def,.gapfield{display:flex;align-items:center}
+.coachbar{margin-top:var(--gap);padding:20px 26px;gap:16px;background:linear-gradient(110deg,#fafaff,#fff 85%);border:1px solid #e3e1fa}
+.coachbar strong{font-size:17px}
+.coachbar .actions{margin-left:auto;flex-shrink:0;gap:18px}
+.coachbar p{font-size:14px;margin:3px 0 0}
+.coachbar+.challenges{margin-top:16px}
+.coachlink{padding:14px 18px;gap:9px;background:#edebff;color:var(--deep);border-radius:13px;width:100%;font-size:14px;font-weight:600;margin:18px 0}
+.coachlink svg:last-child{margin-left:auto}
+.coachgrid{margin-top:18px}
+.coachgrid h3{margin:14px 0}
+.clockline{gap:8px}
+#lessonAdvice .afterlab{margin-top:18px}
+.weekpick{margin:22px 0 8px;gap:8px;flex-wrap:wrap}
+.weekpick a{background:#f4f5fb;border:1px solid transparent;color:#606784;text-align:center;padding:8px 13px;min-width:42px;font-weight:600;border-radius:10px}
+.bubble{width:fit-content;max-width:90%;background:#f2f4f9;padding:12px 17px;font-size:17px;border-radius:3px 17px 17px;line-height:1.65;margin-top:18px}
+.bubble.mine{margin-left:auto;background:#eae7ff;color:#463ca3;border-radius:17px 3px 17px 17px;margin-top:12px;margin-bottom:20px}
+h2.phrase{letter-spacing:0;font-size:27px;line-height:1.42;margin-top:10px}
+.chips{gap:8px;flex-wrap:wrap}
+.chips span{background:#f1f0fe;padding:7px 12px;font-weight:600;color:#5242bc;border-radius:9px}
+.practice .passage{font:400 18px/2.35 "Segoe UI",Arial,sans-serif;color:#282d48;margin:20px 0}
+.gapfield{display:inline-flex;vertical-align:baseline;align-items:baseline;flex-wrap:wrap;max-width:100%;gap:5px}
+.gapfield label{color:#766aad;font:600 13px 'Segoe UI',sans-serif}
+.gapfield input{font:500 16px/1.5 'Segoe UI',sans-serif;background:#f2f1fe;border:1px solid #dedcf5;border-bottom:2px solid #a79bf0;max-width:calc(100% - 26px);border-radius:7px;color:#4034a6;padding:5px 9px;min-width:0;width:15ch}
+.gapfield input:focus{width:min(25ch,85%)}
+.gapfield input:disabled{opacity:1;cursor:text;width:auto;max-width:calc(100% - 30px)}
+.nohelp .cue{display:none}
+input.good,.choice.selected{border-color:#9edebd;color:#126f55;background:#e7faf2}
+input.bad{border-color:#f7aeae;color:#983f53;background:#fff0f1}
+.explain,.citation,.def{border-top:1px solid var(--border);padding:16px 0;line-height:1.65}
+.def .sound{margin-left:auto}
+.explain p,.citation p{font-size:15px;margin:.35em 0;line-height:1.7}
+.positive,.negative{font-weight:600;gap:6px;overflow-wrap:anywhere}
+.positive{color:#0b815f}.negative{color:#b53d54}
+.research{margin-top:20px}
+.research .citation{margin-top:14px}
+.self{align-items:stretch;flex-direction:column;gap:8px;margin-top:20px}
+.self strong{margin-bottom:6px}
+.self .choice{font-size:15px}
+#listenResult .card{margin-top:20px}
+#listenResult .actions{margin:14px 0}
+.steps{padding-left:24px;line-height:1.8}
+.steps li{margin-bottom:10px}
+.steps li::marker{color:var(--primary);font-weight:bold}
+.heard:after{content:"✓";font-size:13px}
+.practice .sub,#recallMsg,#usageCheck{font-size:14px}
+.practice legend{white-space:pre-line}
+#diagnosis{scroll-margin-top:22px}
+@media(min-width:836px) and (max-width:1060px){
+ nav{gap:15px}
+ nav a{font-size:14px}
+ .top{gap:10px}
+}
+@media(max-width:920px) and (min-width:836px){
+ nav{gap:12px}
+ .brand{font-size:20px}
+ nav a{font-size:13px}
+ .utilities{gap:10px}
+}
+@media(max-width:750px){
+ .coachbar{padding:18px;flex-wrap:wrap;gap:12px}
+ .coachbar>div:first-of-type{width:calc(100% - 62px)}
+ .coachbar .actions{margin-left:0;width:100%;justify-content:flex-end}
+ .coachbar strong{font-size:16px}
+ .coachbar p{font-size:13px}
+ .coachlink{padding:12px;font-size:13px}
+ .filters{gap:6px}
+ .filters a{font-size:13px;padding:8px 10px}
+ .practice .passage{font-size:17px}
+ .weekpick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+ .weekpick a{min-width:0;padding:9px 0;font-size:13px;display:grid;place-items:center}
+ .bubble{font-size:16px}
+ .clockline{align-items:flex-start}
+}
+@media(max-width:500px){
+ .weekpick{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .weekpick a{font-size:12px}
+ .filters a{flex:1;justify-content:center;white-space:nowrap}
+ .coachbar .actions .btn{padding:8px 12px;font-size:13px}
+ .wordpair strong{font-size:16px}
+ .practice .between{flex-wrap:wrap}
+ .practice .between>p.english{flex:1}
+}
+
+
+.calendar-tip strong{display:inline-flex;align-items:center;margin-left:auto;gap:2px;color:var(--deep);font-weight:600}
+.focusline{display:flex;gap:6px;align-items:center;font-size:13px;color:#69718a;margin:-10px 0 22px}
+.focusline span{margin-left:auto}
+.focusline b{color:var(--primary);font-weight:600}
+@media(max-width:390px){.focusline{font-size:12px}.calendar-tip{font-size:12px}}
+
