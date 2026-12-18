@@ -29,7 +29,7 @@ header{background:#fff;border-bottom:1px solid #edeff5;position:relative;z-index
 .top,.brand,nav,.utilities,.avatar,.bookmark,.between,.actions,.btn,.metadata,.metadata span,.eyebrow,.minor,.fire,.calendar-tip,.task,.more,.done,.start,.cap,.sound,.plain,.tabs,.edit,.skill,.challenges a,.note,.check,.voice .actions,.player,.stamp,.menu>*{display:flex;align-items:center}
 .between{justify-content:space-between;gap:12px}
 .top{height:76px;justify-content:space-between;gap:16px}
-.brand{font-size:25px;letter-spacing:-1.2px;font-weight:800;gap:7px;font-family:"Segoe UI",Arial,sans-serif;line-height:1}
+.brand{font-size:25px;font-weight:800;gap:7px;white-space:nowrap;line-height:1.2}
 .brand img{transform:rotate(-6deg)}
 nav{align-self:stretch;gap:clamp(22px,2.7vw,44px);margin-right:22px}
 nav a{height:100%;display:flex;align-items:center;position:relative;font-weight:500;font-size:15px;color:#4f536b;white-space:nowrap}

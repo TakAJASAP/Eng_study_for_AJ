@@ -137,7 +137,7 @@ function toast(msg){
   clearTimeout(timer);timer=setTimeout(()=>notice.classList.remove('show'),3000)
 }
 function header(active){
-  $('#top').innerHTML=`<a href="#home" class="brand"><img src="./assets/mark.svg" alt="" width="40" height="40">LingoPath</a>
+  $('#top').innerHTML=`<a href="#home" class="brand"><img src="./assets/mark.svg" alt="" width="40" height="40">安洁学英语</a>
     <nav id="nav" aria-label="主导航">${Object.entries(nav).map(([k,v])=>`<a href="#${k}" ${k===active?'aria-current="page"':''}>${v}${k==='extra'?'<i></i>':''}</a>`).join('')}</nav>
     <div class="utilities">
     <a href="#favorites" class="bookmark ${active==='favorites'?'chosen':''}" aria-label="我的收藏" title="我的收藏">${icon('Bookmark',22)}</a>
@@ -673,7 +673,7 @@ function backup(){
 }
 function download(){
  const blob=new Blob([JSON.stringify({format:'LingoPath-1',date:today(),progress:data})],{type:'application/json'});
- const a=document.createElement('a');a.download='LingoPath-'+today()+'.json';
+ const a=document.createElement('a');a.download='安洁学英语-'+today()+'.json';
  a.href=URL.createObjectURL(blob);modal.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
 function validateBackup(doc){
@@ -1253,7 +1253,7 @@ favorites:()=>favorites(a),review,quest:questPage};
  if(current?.t==='mixed')setupMixed();
  if(current?.t==='daily')$('#quiz').closest('section').hidden=true;
  if(current?.t==='quest')turn();else if(current){finishBar();updateFeedback()}
- document.title=($('#main h1')?.textContent||'雅思英语学习')+' · LingoPath';
+ document.title=($('#main h1')?.textContent||'雅思英语学习')+' · 安洁学英语';
  window.scrollTo(0,0);
  if(id!=='home')main.focus({preventScroll:true})
 }
